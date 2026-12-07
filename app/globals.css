@@ -6,6 +6,14 @@
   * {
     cursor: none !important;
   }
+
+  html[data-xray="active"] * {
+    cursor: crosshair !important;
+  }
+
+  html[data-xray="active"] .custom-cursor-root {
+    display: none !important;
+  }
 }
 
 @theme {

@@ -18,6 +18,7 @@ const fraunces = Fraunces({
 });
 
 import CustomCursor from "@/components/uilayouts/custom-cursor";
+import XRayInspector from "@/components/uilayouts/xray-inspector";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://munachi.cv"),
@@ -196,9 +197,10 @@ export default function RootLayout({
       <body
         className={`${googleSans.variable} ${fraunces.variable} antialiased min-h-full flex flex-col max-w-5xl mx-auto px-5 md:px-8 lg:px-0 bg-soft-linen text-gunmetal relative overflow-x-hidden selection:bg-sky-surge/30`}
       >
-        <div className="block">
+        <div className="block custom-cursor-root">
           <CustomCursor />
         </div>
+        <XRayInspector />
         <Navbar />
         {children}
       </body>
