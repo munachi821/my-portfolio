@@ -296,8 +296,8 @@ export const projects: Project[] = [
       "Local Business Map Integration",
     ],
     gallery: [adihills_screenshot],
-    myTooling: ["React", "Tailwind CSS"],
-    fullStack: ["Coming soon"],
+    myTooling: ["HTML5", "Tailwind CSS"],
+    fullStack: ["HTML5", "Tailwind CSS"],
   },
   {
     title: "Above Printing & Training Services",
