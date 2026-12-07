@@ -78,6 +78,8 @@ export default function ContactSection() {
   return (
     <motion.section
       id="contact"
+      data-xray-label="Contact Card"
+      data-xray-note="Observed by the floating navbar to adapt into dark mode over this section"
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.3 }}
